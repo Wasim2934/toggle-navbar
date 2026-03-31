@@ -6,7 +6,7 @@ This project includes a desktop navigation bar and a mobile sidebar menu with to
 ## Live Demo - https://wasim2934.github.io/toggle-navbar/
 
 ## 🚀 Features
-
+ 
 - Responsive Navbar
 - Desktop navigation links
 - Mobile sidebar menu
